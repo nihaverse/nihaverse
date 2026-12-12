@@ -1,14 +1,14 @@
 <!-- BANNER: apni image yahan add karna -->
 <div align="center">
-  <img src="PLACEHOLDER_BANNER_IMAGE_URL" alt="Banner" width="100%" />
+  <img src="./banner.svg" alt="Niharika Saini Banner" width="100%" />
 
-  <h1>Niharika Saini</h1>
-  <h3>✨ Full-Stack Software Engineer & AI/ML Enthusiast ✨</h3>
-
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/nihaverse"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=nihaverse&style=for-the-badge&color=blueviolet" alt="Profile Views" />
+<p align="center">
+  <a href="https://linkedin.com/in/niharika-saini-98462b384"><img src="https://img.shields.io/badge/LinkedIn-111a2e?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzIyZDNlZSIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEyIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTJ6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://github.com/nihaverse"><img src="https://img.shields.io/badge/GitHub-111a2e?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub" /></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=nihaverse&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS&labelColor=111a2e" alt="Profile Views" />
+</p>
 </div>
 
 ---
