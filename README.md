@@ -13,15 +13,25 @@
 
 ---
 
-## 💫 About Me
+##  About Me
 
-👋 Hello! I'm **Niharika Saini**, a passionate developer dedicated to crafting clean code and robust architectures. I love bridging the gap between complex backend logic and intuitive frontend interfaces.
+```python
+class Niharika:
+    role = "Full-Stack Software Engineer & AI/ML Enthusiast"
+    currently_building = "AgentFlow: distributed, fault-tolerant AI workflow orchestration"
+    backend = ["Python", "Django", "FastAPI"]
+    cloud = "Exploring AWS concepts locally with Floci, deployed on Vercel & Render"
+    currently_learning = ["Linux (WSL Ubuntu)", "System Design", "Cloud-native architectures"]
+    past_projects = ["ai-code-reviewer", "neural-storm (predictive maintenance with XGBoost)"]
+    interests = ["Generative AI", "API design", "Developer tooling"]
+    open_to = ["Open-source", "AI/ML projects", "Innovative web apps"]
 
-- 🚀 **Currently working on:** Advanced full-stack applications integrated with Large Language Models (LLMs).
-- 🤝 **Collaboration interests:** Open-source initiatives, AI/ML projects, and innovative web applications.
-- 📚 **Currently learning:** Advanced system design, cloud-native architectures, and deep learning optimization.
-- 💡 **Technical interests:** Generative AI, API design, serverless architectures, and developer tooling.
-- 💬 **Ask me about:** React, Node.js, Python, database design, or anything tech-related!
+    def ask_me_about(self):
+        return ["Python", "Django", "Database design", "React", "Node.js", "Anything tech"]
+
+    def philosophy(self):
+        return "Build. Learn. Ship."
+```
 
 ---
 
