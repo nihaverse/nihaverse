@@ -74,22 +74,23 @@
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=nihaverse&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nihaverse&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nihaverse&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nihaverse&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nihaverse&theme=radical&hide_border=true" alt="Contribution Streak" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nihaverse&theme=tokyonight&hide_border=true" />
+</p>
 
----
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nihaverse&theme=tokyonight" />
+</p>
 
-## 💻 Commit Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nihaverse&layout=donut&theme=radical&hide_border=true" alt="Top Languages" height="180" />
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nihaverse&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nihaverse&theme=tokyonight" />
+</p>
 
 ---
 
@@ -101,39 +102,6 @@
 
 ---
 
-## 📌 Featured Repositories
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/nihaverse/ai-agent-orchestrator">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nihaverse&repo=ai-agent-orchestrator&theme=radical&hide_border=true" alt="ai-agent-orchestrator" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/nihaverse/fullstack-saas-template">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nihaverse&repo=fullstack-saas-template&theme=radical&hide_border=true" alt="fullstack-saas-template" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/nihaverse/realtime-analytics-dashboard">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nihaverse&repo=realtime-analytics-dashboard&theme=radical&hide_border=true" alt="realtime-analytics-dashboard" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/nihaverse/secure-auth-gateway">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=nihaverse&repo=secure-auth-gateway&theme=radical&hide_border=true" alt="secure-auth-gateway" />
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
 <div align="center">
   <i>Thanks for stopping by! Feel free to star ⭐ my repositories if you find them helpful.</i>
-  <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=nihaverse&style=flat-square&color=blueviolet" alt="Profile Views" />
 </div>
