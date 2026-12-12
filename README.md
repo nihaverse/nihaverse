@@ -85,14 +85,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/a855f7/nihaverse" alt="Contribution Graph" width="100%" />
-</div>
-
----
-
 ## 💻 Commit Activity
 
 <div align="center">
